@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+    background: #f4f8fc;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+    text-align: center;
+}
+
+button,
+select,
+input,
+textarea {
+    font-family: inherit;
+}
+
+p {
+    line-height: 1.6;
+}
